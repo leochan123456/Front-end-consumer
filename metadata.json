@@ -1,0 +1,9 @@
+{
+  "name": "Front end IS3010",
+  "description": "B2B SaaS application for the storage industry with AI voice-to-text and camera assistance.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
